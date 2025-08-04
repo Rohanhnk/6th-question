@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Product Listing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>TechStore</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="products">
+            <h2>Featured Products</h2>
+            <div class="products-grid">
+
+                <article class="product-card" data-product-id="1">
+                    <div class="product-image">
+                        <img src="/images/Gemini_Generated_Image_ioaaz9ioaaz9ioaa.png" alt="Wireless Bluetooth Headphones">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Bluetooth Headphones</h3>
+                        <p class="product-description">Premium noise-cancelling wireless headphones with 30-hour battery life and superior sound quality.</p>
+                        <div class="product-price">
+                            <span class="price">₹7,499</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn" type="button" aria-label="Add Wireless Bluetooth Headphones to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="2">
+                    <div class="product-image">
+                        <img src="/images/Gemini_Generated_Image_sd7r3asd7r3asd7r.png" alt="Smart Fitness Watch">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smart Fitness Watch</h3>
+                        <p class="product-description">Track your fitness goals with this water-resistant smartwatch featuring heart rate monitoring and GPS.</p>
+                        <div class="product-price">
+                            <span class="price">₹12,499</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn" type="button" aria-label="Add Smart Fitness Watch to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card sold-out" data-product-id="3" aria-label="Product currently sold out">
+                    <div class="product-image">
+                        <img src="/images/Gemini_Generated_Image_2ibie22ibie22ibi.png" alt="Latest Smartphone">
+                        <div class="sold-out-overlay">
+                            <span class="sold-out-text">Sold Out</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Latest Smartphone</h3>
+                        <p class="product-description">Cutting-edge smartphone with 5G connectivity, triple camera system, and all-day battery life.</p>
+                        <div class="product-price">
+                            <span class="price">₹58,499</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn" type="button" disabled aria-label="Latest Smartphone is currently sold out">
+                                <span class="sr-only">Sold Out - </span>Notify When Available
+                            </button>
+                        </div>
+                        <div class="availability-status" aria-live="polite">
+                            <span class="status-text">Currently out of stock</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="4">
+                    <div class="product-image">
+                        <img src="images/Gemini_Generated_Image_f4qo1zf4qo1zf4qo.png" alt="Adjustable Laptop Stand">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Adjustable Laptop Stand</h3>
+                        <p class="product-description">Ergonomic aluminum laptop stand with adjustable height and angle for comfortable working.</p>
+                        <div class="product-price">
+                            <span class="price">₹2,899</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn" type="button" aria-label="Add Adjustable Laptop Stand to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="5">
+                    <div class="product-image">
+                        <img src="/images/images (1).jpg" alt="USB-C Hub">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">USB-C Hub</h3>
+                        <p class="product-description">7-in-1 USB-C hub with HDMI output, USB 3.0 ports, SD card reader, and fast charging support.</p>
+                        <div class="product-price">
+                            <span class="price">₹3,799</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn" type="button" aria-label="Add USB-C Hub to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card limited-stock" data-product-id="6">
+                    <div class="product-image">
+                        <img src="/images/Gemini_Generated_Image_f6fqkvf6fqkvf6fq.png" alt="Wireless Gaming Mouse">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Gaming Mouse</h3>
+                        <p class="product-description">High-precision wireless gaming mouse with customizable RGB lighting and programmable buttons.</p>
+                        <div class="product-price">
+                            <span class="price">₹4,999</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn" type="button" aria-label="Add Wireless Gaming Mouse to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                        <div class="availability-status" aria-live="polite">
+                            <span class="status-text limited">Only 3 left in stock</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechStore. All rights reserved.</p>
+    </footer>
+</body>
+</html>
